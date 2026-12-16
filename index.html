@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827">
+<meta name="description" content="Plan your work. Track your progress. Own your learning. Student focus and productivity command centre.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Focus OS">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+<title>Focus OS | Student Command Centre</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--text:#172033;--muted:#69758b;--line:#e5eaf2;--accent:#0f9d8a;--accent2:#dff8f2;--nav:#111827;--shadow:0 10px 30px #1720330b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{max-width:1150px;margin:auto;padding:20px}.hero{background:linear-gradient(120deg,#111827,#183b4b);color:white;padding:26px;border-radius:24px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:240px;height:240px;border:45px solid #5eead422;border-radius:50%;right:-65px;top:-105px}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em}.logo{display:grid;place-items:center;width:42px;height:42px;background:#5eead4;color:#073b36;border-radius:13px;font-size:22px}.pill{font-size:12px;background:#164e45;color:#a7f3d0;padding:5px 10px;border-radius:99px}.hero h1{font-size:clamp(27px,5vw,40px);line-height:1.12;margin:26px 0 7px;position:relative;z-index:1}.hero p{color:#cbd5e1;margin:0;position:relative;z-index:1}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px;position:relative;z-index:1}.metric{background:#ffffff12;border:1px solid #ffffff18;border-radius:16px;padding:13px}.metric .label{font-size:12px;color:#cbd5e1}.metric strong{display:block;font-size:26px;margin-top:3px}.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;margin-top:18px}.sidebar,.panel,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.sidebar{padding:12px;height:max-content;position:sticky;top:12px}.navbtn{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;color:var(--muted);padding:12px;border-radius:12px;text-align:left;margin:2px 0}.navbtn.active{background:var(--accent2);color:#087666;font-weight:700}.navbtn span{width:22px;text-align:center}.sidebar-note{border-top:1px solid var(--line);margin-top:12px;padding:14px 8px 5px;color:var(--muted);font-size:12px}.content{min-width:0}.section{display:none}.section.active{display:block}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:2px 0 16px}.section-head h2{margin:0;font-size:23px}.muted{color:var(--muted)}.small{font-size:12px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:18px}.card h3{margin:0 0 12px;font-size:16px}.progress-track{height:9px;background:#e8edf3;border-radius:99px;overflow:hidden}.progress-fill{height:100%;background:var(--accent);border-radius:99px;transition:width .2s}.row{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.task{display:flex;gap:11px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.task:last-child{border-bottom:0}.task input[type=checkbox]{width:19px;height:19px;accent-color:var(--accent);flex-shrink:0}.task-title{font-weight:650}.task.done .task-title{text-decoration:line-through;color:#8a94a6}.task-meta{font-size:12px;color:var(--muted)}.task-main{flex:1;min-width:0}.icon-btn{border:0;background:transparent;color:#8b95a7;font-size:17px;padding:5px}.btn{border:0;background:var(--accent);color:#fff;padding:10px 14px;border-radius:11px;font-weight:700}.btn.secondary{background:#edf2f7;color:#354258}.btn.danger{background:#fff0f0;color:#b42318}.btn:disabled{opacity:.5;cursor:not-allowed}.field{width:100%;padding:11px 12px;border:1px solid #dbe2ec;border-radius:11px;background:#fff;color:var(--text);min-width:0}.formgrid{display:grid;grid-template-columns:minmax(0,1fr) 145px 125px;gap:8px}.subjecttag{font-size:11px;background:#eef6f5;color:#087666;padding:3px 7px;border-radius:6px}.timerbox{background:#111827;color:white;border-radius:20px;padding:24px;text-align:center}.timer{font-size:clamp(45px,10vw,68px);font-weight:750;letter-spacing:.04em;font-variant-numeric:tabular-nums;line-height:1.2;margin:15px 0}.timer-modes{display:flex;justify-content:center;flex-wrap:wrap;gap:7px}.timer-modes button{border:1px solid #ffffff25;background:#ffffff0b;color:#dbeafe;padding:8px 13px;border-radius:9px}.timer-modes button.selected{background:#0f766e;color:white;border-color:#5eead4}.timer-actions{display:flex;justify-content:center;gap:9px;margin-top:16px}.timerbox .btn.secondary{background:#263346;color:#fff}.timerbox .muted{color:#cbd5e1}.subject-row{margin:14px 0}.subject-row .row{margin-bottom:6px}.subject-row .progress-track{height:7px}.empty{text-align:center;padding:25px;color:var(--muted)}.quote{background:linear-gradient(120deg,#e4faf5,#eff7ff);border:1px solid #ccefe6;padding:18px;border-radius:16px}.quote strong{display:block;margin-bottom:5px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:20px 0 4px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#172033;color:white;padding:10px 16px;border-radius:12px;box-shadow:0 8px 28px #0002;display:none;z-index:5;max-width:90vw}.toast.show{display:block}@media(max-width:760px){.app{padding:12px}.hero{padding:20px;border-radius:19px}.metrics{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr;gap:12px}.sidebar{position:static;display:flex;overflow:auto;padding:6px;gap:3px}.navbtn{width:auto;white-space:nowrap;padding:10px}.sidebar-note{display:none}.cards{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr 1fr}.formgrid input{grid-column:1/-1}.section-head{align-items:start;flex-direction:column}.metric strong{font-size:23px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="hero">
+ <div class="topline"><div class="brand"><div class="logo">ϟ</div><div>FOCUS OS <div style="font-size:10px;color:#a7f3d0;font-weight:500;letter-spacing:.15em">STUDENT COMMAND CENTRE</div></div></div><div class="pill">● PERSONAL WORKSPACE</div></div>
+ <h1 id="greeting">Make today count.</h1><p>Plan your work. Track your progress. Own your learning.</p>
+ <div class="metrics">
+  <div class="metric"><div class="label">Tasks completed</div><strong id="metricTasks">0/0</strong></div>
+  <div class="metric"><div class="label">Study time today</div><strong id="metricTime">0m</strong></div>
+  <div class="metric"><div class="label">Goal progress</div><strong id="metricGoal">0%</strong></div>
+  <div class="metric"><div class="label">Focus sessions</div><strong id="metricSessions">0</strong></div>
+ </div>
+</header>
+<div class="layout">
+ <nav class="sidebar" aria-label="Main navigation">
+  <button class="navbtn active" data-tab="overview"><span>⌂</span> Overview</button>
+  <button class="navbtn" data-tab="tasks"><span>☷</span> Tasks</button>
+  <button class="navbtn" data-tab="focus"><span>◷</span> Focus timer</button>
+  <button class="navbtn" data-tab="stats"><span>▥</span> Analytics</button>
+  <div class="sidebar-note">Installable PWA · data stays on this device in local storage.</div>
+ </nav>
+ <main class="content">
+  <section class="section active" id="overview">
+   <div class="section-head"><div><h2>Overview</h2><div class="muted small" id="todayDate"></div></div><button class="btn" id="quickAdd">＋ Add task</button></div>
+   <div class="cards">
+    <div class="card"><div class="row between"><h3>Daily study goal</h3><span>🎯</span></div><div class="row between"><strong style="font-size:25px" id="goalNumbers">0 / 120 min</strong><label class="small muted">Target <select id="goalSelect" class="field" style="width:auto;padding:5px 7px"><option>60</option><option>90</option><option selected>120</option><option>180</option><option>240</option></select></label></div><div class="progress-track" style="margin-top:12px"><div class="progress-fill" id="goalBar" style="width:0%"></div></div><div class="muted small" id="goalCaption" style="margin-top:8px">Every focused minute counts.</div></div>
+    <div class="card"><h3>Today's power move</h3><div class="quote"><strong>One hard thing first.</strong><span class="small">Finish one challenging task before switching subjects. Fewer context switches, better concentration.</span></div></div>
+   </div>
+   <div class="card" style="margin-top:14px"><div class="row between"><h3 style="margin:0">Priority checklist</h3><button class="btn secondary" data-goto="tasks">View all</button></div><div id="priorityTasks"></div></div>
+  </section>
+  <section class="section" id="tasks">
+   <div class="section-head"><div><h2>Task manager</h2><div class="muted small">Add, complete, delete and organise your work.</div></div></div>
+   <div class="card">
+    <form id="taskForm"><div class="formgrid"><input id="taskName" class="field" maxlength="100" placeholder="e.g. Revise gravitation" required><select id="taskSubject" class="field"><option>Science</option><option>Maths</option><option>English</option><option>SST</option><option>Olympiad</option><option>Other</option></select><select id="taskMins" class="field"><option value="15">15 minutes</option><option value="25" selected>25 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></div><button class="btn" style="margin-top:9px" type="submit">＋ Add task</button></form>
+    <div id="allTasks" style="margin-top:14px"></div><div class="row between" style="margin-top:12px"><span class="muted small" id="taskSummary"></span><button class="btn secondary" id="clearCompleted" type="button">Clear completed</button></div>
+   </div>
+  </section>
+  <section class="section" id="focus">
+   <div class="section-head"><div><h2>Focus room</h2><div class="muted small">A real countdown that keeps running while this page stays open.</div></div></div>
+   <div class="timerbox">
+    <div class="muted small" id="timerLabel">DEEP WORK</div><div class="timer" id="timerDisplay">25:00</div>
+    <div class="timer-modes"><button data-minutes="15">15 min</button><button class="selected" data-minutes="25">25 min</button><button data-minutes="45">45 min</button><button data-minutes="60">60 min</button></div>
+    <div class="timer-actions"><button class="btn" id="timerStart">▶ Start</button><button class="btn secondary" id="timerReset">↺ Reset</button></div>
+    <div class="muted small" id="timerStatus" style="margin-top:14px">Choose a session and press Start.</div>
+   </div>
+   <div class="card" style="margin-top:14px"><h3>Session settings</h3><label class="small muted" for="focusMode">Focus style</label><select id="focusMode" class="field" style="margin-top:6px"><option>Deep work</option><option>Revision</option><option>Olympiad drill</option><option>Reading</option></select><p class="muted small">When the timer finishes, log the completed session to update your daily statistics. Keep this page open for the most reliable countdown.</p><button class="btn" id="logSession" disabled>✓ Log completed session</button></div>
+  </section>
+  <section class="section" id="stats">
+   <div class="section-head"><div><h2>Analytics</h2><div class="muted small">Your activity, calculated from locally stored records.</div></div></div>
+   <div class="cards">
+    <div class="card"><div class="muted small">Tasks completed</div><strong style="font-size:30px" id="statTasks">0</strong></div>
+    <div class="card"><div class="muted small">Minutes studied today</div><strong style="font-size:30px" id="statMinutes">0</strong></div>
+    <div class="card"><div class="muted small">Sessions logged today</div><strong style="font-size:30px" id="statSessions">0</strong></div>
+    <div class="card"><div class="muted small">Daily goal achieved</div><strong style="font-size:30px" id="statPercent">0%</strong></div>
+   </div>
+   <div class="card" style="margin-top:14px"><h3>Task completion by subject</h3><div id="subjectStats"></div></div>
+   <div class="card" style="margin-top:14px"><h3>Data & privacy</h3><p class="muted small">Tasks and daily totals are stored in this browser using local storage. They are not sent to a server by this standalone app. Clearing browser site data can erase them.</p><div class="row" style="flex-wrap:wrap"><button class="btn secondary" id="exportData">Export backup (JSON)</button><button class="btn danger" id="resetData">Reset all app data</button></div></div>
+  </section>
+ </main>
+</div>
+<div class="footer">FOCUS OS · Installable PWA · Your data stays on this device</div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(()=>{
+'use strict';
+const KEY='focus-os-student-v1';
+const $=id=>document.getElementById(id);
+const today=()=>new Date().toLocaleDateString('en-CA');
+const fresh=()=>({tasks:[{id:1,name:'Revise Science',subject:'Science',mins:30,done:false},{id:2,name:'Practise Mathematics',subject:'Maths',mins:25,done:false},{id:3,name:'Read English literature',subject:'English',mins:20,done:false},{id:4,name:'Review Social Science',subject:'SST',mins:30,done:false}],goal:120,days:{},nextId:5});
+let state;
+try{state=JSON.parse(localStorage.getItem(KEY))||fresh()}catch{state=fresh()}
+if(!state.days)state.days={};
+if(!state.tasks)state.tasks=[];
+let selectedMinutes=25,remaining=1500,timerEnd=null,interval=null,completedPending=false;
+const day=()=>{if(!state.days[today()])state.days[today()]={minutes:0,sessions:0};return state.days[today()]};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){toast('Could not save locally. Export a backup.')}render()}
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2300)}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function taskHTML(t){return `<div class="task ${t.done?'done':''}"><input type="checkbox" aria-label="Complete ${esc(t.name)}" data-check="${t.id}" ${t.done?'checked':''}><div class="task-main"><div class="task-title">${esc(t.name)}</div><div class="task-meta">${esc(t.subject)} · ${t.mins} min</div></div><button class="icon-btn" title="Delete task" aria-label="Delete ${esc(t.name)}" data-delete="${t.id}">✕</button></div>`}
+function render(){
+ const d=day(),done=state.tasks.filter(t=>t.done).length,total=state.tasks.length,pct=Math.min(100,Math.round(d.minutes/state.goal*100));
+ $('metricTasks').textContent=`${done}/${total}`;$('metricTime').textContent=d.minutes>=60?`${Math.floor(d.minutes/60)}h ${d.minutes%60}m`:`${d.minutes}m`;$('metricGoal').textContent=pct+'%';$('metricSessions').textContent=d.sessions;
+ $('goalNumbers').textContent=`${d.minutes} / ${state.goal} min`;$('goalBar').style.width=pct+'%';$('goalCaption').textContent=pct>=100?'Daily goal achieved. Excellent work!':`${state.goal-d.minutes} focused minutes to reach your goal.`;$('goalSelect').value=String(state.goal);
+ $('priorityTasks').innerHTML=state.tasks.slice(0,3).map(taskHTML).join('')||'<div class="empty">No tasks yet. Add one to get started.</div>';
+ $('allTasks').innerHTML=state.tasks.map(taskHTML).join('')||'<div class="empty">Your task list is clear. Add your first task above.</div>';
+ $('taskSummary').textContent=`${done} completed · ${total-done} remaining · ${total} total`;
+ $('statTasks').textContent=done;$('statMinutes').textContent=d.minutes;$('statSessions').textContent=d.sessions;$('statPercent').textContent=pct+'%';
+ const subjects=['Science','Maths','English','SST','Olympiad','Other'];
+ $('subjectStats').innerHTML=subjects.map(s=>{let a=state.tasks.filter(t=>t.subject===s),n=a.filter(t=>t.done).length,p=a.length?Math.round(n/a.length*100):0;return `<div class="subject-row"><div class="row between"><span>${s}</span><span class="muted small">${n}/${a.length} done</span></div><div class="progress-track"><div class="progress-fill" style="width:${p}%"></div></div></div>`}).join('');
+}
+function goto(tab){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===tab));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='tasks')$('taskName').focus({preventScroll:true});}
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>goto(b.dataset.tab)));
+document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>goto(b.dataset.goto)));
+document.addEventListener('change',e=>{const c=e.target.closest('[data-check]');if(c){const t=state.tasks.find(t=>t.id===Number(c.dataset.check));if(t){t.done=c.checked;save();toast(t.done?'Task completed!':'Task reopened.')}}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-delete]');if(b){state.tasks=state.tasks.filter(t=>t.id!==Number(b.dataset.delete));save();toast('Task deleted.')}});
+$('taskForm').addEventListener('submit',e=>{e.preventDefault();const name=$('taskName').value.trim();if(!name)return;state.tasks.push({id:state.nextId++,name,subject:$('taskSubject').value,mins:Number($('taskMins').value),done:false});$('taskName').value='';save();toast('Task added.')});
+$('quickAdd').addEventListener('click',()=>{goto('tasks');$('taskName').focus()});
+$('clearCompleted').addEventListener('click',()=>{state.tasks=state.tasks.filter(t=>!t.done);save();toast('Completed tasks cleared.')});
+$('goalSelect').addEventListener('change',e=>{state.goal=Number(e.target.value);save();toast('Daily goal updated.')});
+$('todayDate').textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+$('greeting').textContent=(new Date().getHours()<12?'Good morning.':new Date().getHours()<17?'Make this afternoon count.':'Make today count.');
+function showTime(){const m=Math.floor(remaining/60),s=remaining%60;$('timerDisplay').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');document.title=$('timerDisplay').textContent+' · Focus OS'}
+function stopTimer(){if(interval)clearInterval(interval);interval=null;timerEnd=null}
+function tick(){if(timerEnd===null)return;remaining=Math.max(0,Math.ceil((timerEnd-Date.now())/1000));showTime();if(remaining<=0){stopTimer();completedPending=true;$('timerStart').textContent='▶ Start';$('timerStatus').textContent='Session complete! Log it below to update your stats.';$('logSession').disabled=false;try{if('Notification'in window&&Notification.permission==='granted')new Notification('Focus OS',{body:'Focus session complete. Take a short break!'});else if(navigator.vibrate)navigator.vibrate([180,100,180])}catch{}toast('Focus session complete!')}}
+function resetTimer(){stopTimer();remaining=selectedMinutes*60;completedPending=false;$('timerStart').textContent='▶ Start';$('timerStatus').textContent='Choose a session and press Start.';$('logSession').disabled=true;showTime()}
+document.querySelectorAll('[data-minutes]').forEach(b=>b.addEventListener('click',()=>{selectedMinutes=Number(b.dataset.minutes);document.querySelectorAll('[data-minutes]').forEach(x=>x.classList.toggle('selected',x===b));resetTimer()}));
+$('timerStart').addEventListener('click',()=>{if(timerEnd!==null){stopTimer();$('timerStart').textContent='▶ Resume';$('timerStatus').textContent='Paused. Resume whenever you are ready.';return}if(remaining<=0)remaining=selectedMinutes*60;timerEnd=Date.now()+remaining*1000;$('timerStart').textContent='Ⅱ Pause';$('timerStatus').textContent='Focus in progress. Keep this page open.';$('logSession').disabled=true;interval=setInterval(tick,250);tick()});
+$('timerReset').addEventListener('click',resetTimer);
+$('focusMode').addEventListener('change',()=>{$('timerLabel').textContent=$('focusMode').value.toUpperCase()});
+$('logSession').addEventListener('click',()=>{if(!completedPending){toast('Complete the timer first.');return}day().minutes+=selectedMinutes;day().sessions++;completedPending=false;$('logSession').disabled=true;resetTimer();save();toast('Session logged. Nice work!')});
+$('exportData').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='focus-os-backup-'+today()+'.json';a.click();URL.revokeObjectURL(url);toast('Backup exported.')});
+$('resetData').addEventListener('click',()=>{if(confirm('Reset all tasks and study statistics stored by Focus OS in this browser? This cannot be undone unless you exported a backup.')){stopTimer();state=fresh();save();resetTimer();toast('App data reset.')}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&timerEnd!==null){/* absolute end timestamp keeps timer accurate when returning */}});
+render();showTime();
+})();
+</script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').then(reg => {
+      console.log('Focus OS SW registered', reg.scope);
+    }).catch(err => console.warn('SW registration failed', err));
+  });
+}
+</script>
+</body>
+</html>

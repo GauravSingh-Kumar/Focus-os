@@ -1,0 +1,26 @@
+FOCUS OS — INSTALL GUIDE
+
+IMPORTANT:
+This is a Progressive Web App (PWA). To install it as an app, it must be hosted
+on an HTTPS website, or run from localhost. Opening index.html directly from
+Downloads will let you inspect the page, but service-worker/offline installation
+will not work correctly.
+
+EASIEST METHOD:
+1. Upload the contents of this folder to a static hosting service that provides HTTPS.
+   Examples include GitHub Pages, Netlify, or Cloudflare Pages.
+2. Open the resulting HTTPS URL in Chrome on Android.
+3. Open the browser menu (three dots).
+4. Tap "Install app" or "Add to Home screen".
+5. Confirm. Focus OS will appear on your home screen.
+
+LOCAL TEST ON A COMPUTER:
+1. Extract this ZIP.
+2. Open a terminal in the extracted focus-os-pwa folder.
+3. Run: python -m http.server 8080
+4. Visit http://localhost:8080 in your browser.
+   Note: localhost works on the same computer. To install on a phone, use an HTTPS URL.
+
+DATA:
+Tasks and statistics are stored in the browser on that device. They are not synced
+between devices. Export a JSON backup from Analytics before clearing browser data.
